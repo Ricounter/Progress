@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой трекер</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #12161F;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            max-width: 320px;
+            gap: 16px;
+        }
+        .menu-btn {
+            background-color: #242F3D;
+            color: #FFFFFF;
+            padding: 18px 24px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            border-radius: 16px;
+            transition: background-color 0.2s, transform 0.1s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .menu-btn:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <a href="#films" class="menu-btn">Фильмы</a>
+        <a href="#series" class="menu-btn">Сериалы</a>
+        <a href="#games" class="menu-btn">Игры</a>
+        <a href="#books" class="menu-btn">Книги</a>
+    </div>
+</body>
+</html>
